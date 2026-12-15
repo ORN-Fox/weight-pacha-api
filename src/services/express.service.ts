@@ -64,7 +64,7 @@ const expressService: ExpressService = {
       });
 
       server.get("/", (_req, res) => {
-        res.send("Hello World!");
+        res.send("Hello Pacha!");
       });
 
       server.use(globalErrorHandler);
