@@ -32,7 +32,7 @@ const expressService: ExpressService = {
       });
 
       const corsOptions = {
-        origin: [process.env.CLIENT_BASE_URL],
+        origin: process.env.CLIENT_BASE_URL,
         methods: "GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS",
         credentials: true,
         optionsSuccessStatus: 204,
