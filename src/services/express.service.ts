@@ -54,6 +54,8 @@ const expressService: ExpressService = {
 
       const server = express();
       server.use(bodyParser.json());
+      server.use(express.json());
+      server.use(express.urlencoded({ extended: false }));
       server.use((cors as (options: cors.CorsOptions) => express.RequestHandler)(corsOptions));
       server.options("*", (cors as (options: cors.CorsOptions) => express.RequestHandler)(corsOptions));
       server.use(rateLimiter);
